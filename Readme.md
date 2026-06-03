@@ -1,0 +1,2 @@
+Single-cell RNA-seq analysis of the public NSCLC dataset GSE117570, comparing tumor and adjacent normal lung tissue from four patients.
+The workflow uses R/Seurat for QC, normalization, PCA, clustering, UMAP visualization, marker gene identification, cell type annotation, dataset integration, Tumor vs Normal differential expression, and GO/KEGG enrichment analysis.
